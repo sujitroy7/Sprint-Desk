@@ -1,0 +1,107 @@
+:root {
+  --bg: #f7f5fc;
+  --surface: #ffffff;
+  --sidebar: #f0ebfa;
+  --border: #e8e3f4;
+  --divider: #f0ecf8;
+  --text: #2b2740;
+  --text-muted: #625e7d;
+
+  --primary: #6b5cd6;
+  --primary-ink: #5240c4;
+  --primary-soft: #efebff;
+  --bar-fill: #7f70e3;
+
+  --running-bar-bg: #e4f5ec;
+  --running-row-bg: #f3fbf7;
+  --running-border: #bfe6d2;
+  --running-accent: #23805d;
+  --running-ink: #14513a;
+  --running-label: #1f6b4d;
+
+  --chip-created-bg: #eceaf2;
+  --chip-created-text: #4a4660;
+  --chip-working-bg: #dcebff;
+  --chip-working-text: #1f4e8c;
+  --chip-devdone-bg: #d9f2e6;
+  --chip-devdone-text: #1b5e43;
+  --chip-prraised-bg: #fff1cc;
+  --chip-prraised-text: #7a5200;
+  --chip-merged-bg: #eadffb;
+  --chip-merged-text: #5b3a9e;
+  --chip-testing-bg: #ffe0e8;
+  --chip-testing-text: #9b2c4f;
+  --chip-prodpr-bg: #ffe4d1;
+  --chip-prodpr-text: #8a3b10;
+  --chip-released-bg: #d6f1f3;
+  --chip-released-text: #17606a;
+
+  --tint-violet-bg: #efebff;
+  --tint-violet-label: #4a3db0;
+  --tint-mint-bg: #e4f5ec;
+  --tint-mint-label: #1f6b4d;
+  --tint-peach-bg: #ffeedd;
+  --tint-peach-label: #8a4b12;
+
+  --shadow-row: 0 1px 2px rgba(43, 39, 64, 0.04);
+  --shadow-card: 0 1px 2px rgba(43, 39, 64, 0.04), 0 8px 24px rgba(107, 92, 214, 0.06);
+  --shadow-nav-active: 0 1px 2px rgba(43, 39, 64, 0.05), 0 4px 12px rgba(107, 92, 214, 0.08);
+  --backdrop: rgba(43, 39, 64, 0.35);
+
+  --radius-card: 18px;
+  --radius-control: 12px;
+  --radius-pill: 999px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1c1a26;
+    --surface: #242230;
+    --sidebar: #211f2c;
+    --border: #38354a;
+    --divider: #2e2b3c;
+    --text: #ece9f7;
+    --text-muted: #a7a2c2;
+
+    --primary: #8c7ff0;
+    --primary-ink: #c4bbfc;
+    --primary-soft: #332d5c;
+    --bar-fill: #8c7ff0;
+
+    --running-bar-bg: #1c3327;
+    --running-row-bg: #17241e;
+    --running-border: #2f5a44;
+    --running-accent: #4ade9b;
+    --running-ink: #bdebd3;
+    --running-label: #6fe3ae;
+
+    --chip-created-bg: #3a3750;
+    --chip-created-text: #d8d5ea;
+    --chip-working-bg: #1e3a5f;
+    --chip-working-text: #a9cbf2;
+    --chip-devdone-bg: #163c2c;
+    --chip-devdone-text: #9fe2c0;
+    --chip-prraised-bg: #4a3b12;
+    --chip-prraised-text: #f2cf7c;
+    --chip-merged-bg: #3b2e5c;
+    --chip-merged-text: #d3c2f7;
+    --chip-testing-bg: #4a2030;
+    --chip-testing-text: #f4a8c0;
+    --chip-prodpr-bg: #4a2c12;
+    --chip-prodpr-text: #f2b585;
+    --chip-released-bg: #173c40;
+    --chip-released-text: #8fe0e6;
+
+    --tint-violet-bg: #2e2650;
+    --tint-violet-label: #bdb2f7;
+    --tint-mint-bg: #173226;
+    --tint-mint-label: #7fe3b4;
+    --tint-peach-bg: #3a2714;
+    --tint-peach-label: #f2b76e;
+
+    --shadow-row: 0 1px 2px rgba(0, 0, 0, 0.25);
+    --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.25), 0 8px 24px rgba(0, 0, 0, 0.35);
+    --shadow-nav-active: 0 1px 2px rgba(0, 0, 0, 0.3), 0 4px 12px rgba(140, 127, 240, 0.25);
+    --backdrop: rgba(0, 0, 0, 0.55);
+  }
+}

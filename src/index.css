@@ -1,0 +1,85 @@
+@import "tailwindcss";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/inter/700.css";
+@import "./theme/tokens.css";
+
+@theme {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-sidebar: var(--sidebar);
+  --color-border: var(--border);
+  --color-divider: var(--divider);
+  --color-text: var(--text);
+  --color-muted: var(--text-muted);
+
+  --color-primary: var(--primary);
+  --color-primary-ink: var(--primary-ink);
+  --color-primary-soft: var(--primary-soft);
+  --color-bar-fill: var(--bar-fill);
+
+  --color-running-bar: var(--running-bar-bg);
+  --color-running-row: var(--running-row-bg);
+  --color-running-border: var(--running-border);
+  --color-running-accent: var(--running-accent);
+  --color-running-ink: var(--running-ink);
+  --color-running-label: var(--running-label);
+
+  --color-chip-created-bg: var(--chip-created-bg);
+  --color-chip-created-text: var(--chip-created-text);
+  --color-chip-working-bg: var(--chip-working-bg);
+  --color-chip-working-text: var(--chip-working-text);
+  --color-chip-devdone-bg: var(--chip-devdone-bg);
+  --color-chip-devdone-text: var(--chip-devdone-text);
+  --color-chip-prraised-bg: var(--chip-prraised-bg);
+  --color-chip-prraised-text: var(--chip-prraised-text);
+  --color-chip-merged-bg: var(--chip-merged-bg);
+  --color-chip-merged-text: var(--chip-merged-text);
+  --color-chip-testing-bg: var(--chip-testing-bg);
+  --color-chip-testing-text: var(--chip-testing-text);
+  --color-chip-prodpr-bg: var(--chip-prodpr-bg);
+  --color-chip-prodpr-text: var(--chip-prodpr-text);
+  --color-chip-released-bg: var(--chip-released-bg);
+  --color-chip-released-text: var(--chip-released-text);
+
+  --color-tint-violet-bg: var(--tint-violet-bg);
+  --color-tint-violet-label: var(--tint-violet-label);
+  --color-tint-mint-bg: var(--tint-mint-bg);
+  --color-tint-mint-label: var(--tint-mint-label);
+  --color-tint-peach-bg: var(--tint-peach-bg);
+  --color-tint-peach-label: var(--tint-peach-label);
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+}
+
+* {
+  border-color: var(--border);
+}
+
+::selection {
+  background: var(--primary-soft);
+  color: var(--primary-ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

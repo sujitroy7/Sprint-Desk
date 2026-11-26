@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create *)",
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(osascript -e 'tell application \"System Events\" to set theProcs to name of every process whose background only is false')",
+      "Bash(osascript -e 'tell application \"sprint-desk\" to activate')",
+      "Bash(screencapture -x /private/tmp/claude-501/-Users-sujitroy-Developer-devtool/05df4577-7f03-44ba-9d30-d79536292606/scratchpad/sprint-desk-2.png)",
+      "Bash(osascript -e 'tell application \"System Events\" to set frontmost of process \"sprint-desk\" to true')",
+      "Bash(screencapture -x /private/tmp/claude-501/-Users-sujitroy-Developer-devtool/05df4577-7f03-44ba-9d30-d79536292606/scratchpad/sprint-desk-3.png)",
+      "Bash(screencapture -x /private/tmp/claude-501/-Users-sujitroy-Developer-devtool/05df4577-7f03-44ba-9d30-d79536292606/scratchpad/sprint-desk-4.png)",
+      "Bash(screencapture -x /private/tmp/claude-501/-Users-sujitroy-Developer-devtool/05df4577-7f03-44ba-9d30-d79536292606/scratchpad/sprint-desk-5.png)",
+      "Bash(screencapture -x /private/tmp/claude-501/-Users-sujitroy-Developer-devtool/05df4577-7f03-44ba-9d30-d79536292606/scratchpad/sprint-desk-7.png)",
+      "Bash(pkill -f \"target/debug/sprint-desk\")",
+      "Bash(pkill -f \"cargo  run --no-default-features\")",
+      "Bash(pkill -f \"tauri dev\")"
+    ]
+  }
+}
